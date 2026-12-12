@@ -66,3 +66,17 @@ International James Joyce Symposium, The International James Joyce Foundation; U
 
 Alonso-Giráldez, J. M. (2020). The Mental Construction of Reality in James Joyce. Oceánide, 13, 69-77.
 
+[inear Algebraic Structure of Word Senses, with Applications to Polysemy](https://arxiv.org/pdf/1601.03764)
+
+[NOVELTYBENCH: Evaluating Language Models for Humanlike Diversity](https://arxiv.org/pdf/2504.05228) 
+
+[https://wordcraft-writers-workshop.appspot.com/learn](https://wordcraft-writers-workshop.appspot.com/learn)
+
+[Deduplicating Training Data Makes Language Models Better](https://aclanthology.org/2022.acl-long.577.pdf)
+
+[Forcing Diffuse Distributions out of Language Models](https://openreview.net/forum?id=9JY1QLVFPZ)
+
+[Quantifying Memorization Across Neural Language Models](https://arxiv.org/abs/2202.07646) 
+
+[Enhancing Structural Mapping with LLM-derived Abstractions for Analogical Reasoning in Narratives](https://arxiv.org/abs/2603.29997)
+
