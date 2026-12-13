@@ -80,3 +80,10 @@ Alonso-Giráldez, J. M. (2020). The Mental Construction of Reality in James Joyc
 
 [Enhancing Structural Mapping with LLM-derived Abstractions for Analogical Reasoning in Narratives](https://arxiv.org/abs/2603.29997)
 
+Fittschen, E., Li, S. X., Lippincott, T., Choshen, L., & Messner, C. (2026). Pretraining Language Models for Diachronic Linguistic Change Discovery. Findings of the Association for Computational Linguistics: EACL 2026, 4627–4642. https://doi.org/10.18653/v1/2026.findings-eacl.241
+
+McGovern, H., Sirin, H., & Lippincott, T. (2025). Characterizing the Effects of Translation on Intertextuality using Multilingual Embedding Spaces. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 2: Short Papers), 161–167. https://doi.org/10.18653/v1/2025.naacl-short.14
+
+McGovern, H., Sirin, H., & Lippincott, T. (2025). Computational Discovery of Chiasmus in Ancient Religious Text. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 2: Short Papers), 154–160. https://doi.org/10.18653/v1/2025.naacl-short.13
+
+Lippincott, T. (2025). Automatic Language Identification in Texts. Computational Linguistics, 51(1), 339–341. https://doi.org/10.1162/coli_r_00521
