@@ -87,3 +87,5 @@ McGovern, H., Sirin, H., & Lippincott, T. (2025). Characterizing the Effects of 
 McGovern, H., Sirin, H., & Lippincott, T. (2025). Computational Discovery of Chiasmus in Ancient Religious Text. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 2: Short Papers), 154–160. https://doi.org/10.18653/v1/2025.naacl-short.13
 
 Lippincott, T. (2025). Automatic Language Identification in Texts. Computational Linguistics, 51(1), 339–341. https://doi.org/10.1162/coli_r_00521
+
+Kirilloff, G., Carroll, C., Daboul, Z., Frank, A., Khan, R., Hinrichs-Morrow, M., & Weingart, R. (2025). ‘Written in the Style of’: ChatGPT and the Literary Canon. Harvard Data Science Review, 7(4). https://doi.org/10.1162/99608f92.6d5fb5ef1
