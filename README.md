@@ -28,6 +28,10 @@ Sułkowski, Ł., Ratajczak, S., & Szczepańska-Woszczyna, K. (2026). Research Et
 
 Zhan, T. (2026). Deep-Learning-Assisted Statistical Methods with Examples in R (1st ed.). Chapman and Hall/CRC. [https://doi-org.tudublin.idm.oclc.org/10.1201/9781003681489](https://www-taylorfrancis-com.tudublin.idm.oclc.org/books/oa-mono/10.1201/9781003681489/deep-learning-assisted-statistical-methods-examples-tianyu-zhan)
 
+Klein, Lauren, Meredith Martin, André Brock, Maria Antoniak, Melanie Walsh, Jessica Marie Johnson, Lauren Tilton, and David Mimno. "Provocations from the humanities for generative AI research." arXiv preprint arXiv:2502.19190 (2025).
+
+Kirilloff, G., Carroll, C., Daboul, Z., Frank, A., Khan, R., Hinrichs-Morrow, M., & Weingart, R. (2025). ‘Written in the Style of’: ChatGPT and the Literary Canon. Harvard Data Science Review, 7(4). https://doi.org/10.1162/99608f92.6d5fb5ef
+
 [Computational Hermeneutics: Evaluating generative AI as a cultural technology](https://arxiv.org/abs/2604.16403)
 
 [Scorecard of AI Benchmark Quality](https://aclanthology.org/2026.evaleval-1.25.pdf), Ayrton San Joaquin, Rokas Gipiškis1, Ze Shen Chin1, AI Standards Lab
