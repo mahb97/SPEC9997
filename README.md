@@ -32,6 +32,8 @@ Klein, Lauren, Meredith Martin, André Brock, Maria Antoniak, Melanie Walsh, Jes
 
 Kirilloff, G., Carroll, C., Daboul, Z., Frank, A., Khan, R., Hinrichs-Morrow, M., & Weingart, R. (2025). ‘Written in the Style of’: ChatGPT and the Literary Canon. Harvard Data Science Review, 7(4). https://doi.org/10.1162/99608f92.6d5fb5ef
 
+Larsen, M. (2026). Master-Narrative Transitions from the Vikings to Artificial Intelligence: How Fiction Helps Communities Adapt to a Changing World (1st ed.). Routledge. https://doi.org/10.4324/9781003733416
+
 [Computational Hermeneutics: Evaluating generative AI as a cultural technology](https://arxiv.org/abs/2604.16403)
 
 [Scorecard of AI Benchmark Quality](https://aclanthology.org/2026.evaleval-1.25.pdf), Ayrton San Joaquin, Rokas Gipiškis1, Ze Shen Chin1, AI Standards Lab
