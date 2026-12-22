@@ -99,3 +99,5 @@ Lippincott, T. (2025). Automatic Language Identification in Texts. Computational
 Kirilloff, G., Carroll, C., Daboul, Z., Frank, A., Khan, R., Hinrichs-Morrow, M., & Weingart, R. (2025). ‘Written in the Style of’: ChatGPT and the Literary Canon. Harvard Data Science Review, 7(4). https://doi.org/10.1162/99608f92.6d5fb5ef1
 
 Maciej Eder, Does size matter? Authorship attribution, small samples, big problem, Digital Scholarship in the Humanities, Volume 30, Issue 2, June 2015, Pages 167–182, [https://doi.org/10.1093/llc/fqt066](https://academic.oup.com/dsh/article/30/2/167/390738)
+
+[Utopia, Duncan Bell and Douglas Mao](https://global.oup.com/academic/product/utopia-9780198922889?lang=en&cc=us)
