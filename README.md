@@ -101,3 +101,5 @@ Kirilloff, G., Carroll, C., Daboul, Z., Frank, A., Khan, R., Hinrichs-Morrow, M.
 Maciej Eder, Does size matter? Authorship attribution, small samples, big problem, Digital Scholarship in the Humanities, Volume 30, Issue 2, June 2015, Pages 167–182, [https://doi.org/10.1093/llc/fqt066](https://academic.oup.com/dsh/article/30/2/167/390738)
 
 [Utopia, Duncan Bell and Douglas Mao](https://global.oup.com/academic/product/utopia-9780198922889?lang=en&cc=us)
+
+[AI-generated literature and the vectorized Word](https://dspace.mit.edu/entities/publication/d36a839f-1268-43b3-b741-bcfa22c1d666)
